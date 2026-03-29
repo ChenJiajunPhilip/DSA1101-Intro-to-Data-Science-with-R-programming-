@@ -1,0 +1,12 @@
+You need to download the zip file to your computer.
+Then, use the password below to unlock the files. 
+Then save the unlocked files into your computer.
+Then try to import each file into R.
+
+If you can view each data set in R, you have successed.
+
+
+
+
+password:
+p&logp
